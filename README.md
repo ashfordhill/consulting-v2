@@ -3,7 +3,7 @@
 - [Fit to existing commerce platforms](#fit-to-existing-commerce-platforms)
 - [Fits into the store they have](#fits-into-the-store-they-have)
 - [Making a room](#making-a-room)
-- [A/B testing](#ab-testing)
+- [Analytics and A/B testing](#analytics-and-ab-testing)
 - [Competition](#competition)
 
 
@@ -27,7 +27,7 @@ Rooms also can contain Analytics.
 
 - A generated (not provided) bg photo would be created alongside the items merging in, to hopefully give the items a flattering scene/Room.
 
-## A/B testing
+## Analytics and A/B testing
 
 - **Can have a test of "rooms or no rooms" first.** It shows a client whether Rooms is worth paying for.
 - **Compare items engagements b/t different Rooms or A/B testing**
