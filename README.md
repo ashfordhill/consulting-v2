@@ -42,6 +42,11 @@ Having a flexible model to be able to trial and error different categories of pr
 
 For instance, maybe you target more of kids/toys/electronics for one site but middle-class tier home goods on another site, etc. There's no reason why different campaigns can't be run in parallel.
 
+## Organization-based displays?
+
+Fun throwback to circa 2020 when I tried to redesign my parents' house's pantry into something more functional than what was going on.
+
+![](.docs/pantry.JPEG)
 
 ## Archive
 
