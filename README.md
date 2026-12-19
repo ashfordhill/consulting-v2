@@ -1,47 +1,50 @@
-# Rooms <!-- omit from toc -->
+# Dropshipping
 
-- [Fit to existing commerce platforms](#fit-to-existing-commerce-platforms)
-- [Fits into the store they have](#fits-into-the-store-they-have)
-- [Making a room](#making-a-room)
-- [Analytics and A/B testing](#analytics-and-ab-testing)
-- [Competition](#competition)
+Whether direct-to-consumer or domestic dropshipping, vendors with quality goods, appealing designs and competitive prices need to be identified.
+
+- It may help to have a native language speaker (Chinese!) be able to work with lesser-estbalished vendors in order to try to find items that aren't already flooded on Amazon/Walmart. Costco has more selectivity I suppose and looking at their market for home goods/furniture might be interesting. 
+  - WIP
+
+- "Dropshipping"  brands I'm drawn towards (it's all made in China/Indonesia anyway)
+  - [Yamazaki](https://theyamazakihome.com/)
+    - I like the small footprint, practicality and simplicity of some of their storage designs 
+  - [IKEA](https://www.ikea.com/)
+    - Good overall design, lots of cool 'aftermarket' mods for their more popular designs. 
+  - [Urban Outfitters Home Goods](https://www.urbanoutfitters.com/home)
+    - Selections are cool but pricey at times
+  - [MoMa Designs](https://store.moma.org/collections/for-the-home)
+    - Stupid prices in there for a lot of stuff
+
+Course, it's good to objectively analyze what goods might perform better over "I like this so let's sell it".
+
+## Vendors - buy existing or provide designs?
+
+China doesn't seem to be great with innovation, but they are great at copying things and manufacturing. Even if you couldn't find a vendor with good designs, if their workhouse is flexible they may be able to provide ways to get copycat items (even from the same manufacturer as the original sometimes lol) of designs you like.
+
+So one of the questions of vendor exploration is to gather data. For example:
+
+- Is it ideal to work with a single vendor to start off or is it reasonable/easy to work with a few at once?
+- As far as vendor offerings, do they offer items that complement one another or is this going to turn into a piecemeal quest?
+- How much easier is it to find vendors that can copycat designs you give them vs vendors that have ready-to-buy items? & cost differences
 
 
-Retrofit existing commerce platforms to try Rooms, for home-goods related stores.
+## People like good designs but they are bad at designing
 
-Rooms also can contain Analytics.
+As friend's grandmother said, "Selling in sets helps, I'd buy a whole set of a room if I liked it". 
 
-## Fit to existing commerce platforms
+I think in general people recognize when a room looks objectively nice when it's already been created, but it can be hard to create good designs from scratch. That's why showrooms in furniture stores can be so helpful. It can be stressful trying to design every single space from scratch yourself.
 
-<p align="center"><img src=".docs/platform-functions.svg" width="200" alt="Rooms connects to Shopify, WooCommerce and BigCommerce through one adapter each, and to custom sites through a raw API."/></p>
+## What to pick!
+
+Any model could really be broken up into different stores/family of stores if wanting to trial different things. It might be hard to predict exactly how catalogs of products might perform ahead of time.
+
+Having a flexible model to be able to trial and error different categories of products quickly would be nice.
+
+For instance, maybe you target more of kids/toys/electronics for one site but middle-class tier home goods on another site, etc. There's no reason why different campaigns can't be run in parallel.
 
 
-## Fits into the store they have
+## Archive
 
-<p align="center"><img src=".docs/puzzle.svg" width="400" alt="Rooms is a puzzle piece that plugs into an existing commerce website through the Rooms API. User accounts and payments are not touched."/></p>
+### SaaS Interactive Storefront Platform
 
-
-## Making a room
-
-<p align="center"><img src=".docs/making-a-room.svg" width="800" alt="Step 1, group the items. Step 2, add a background, either a provided photo or a generated one. Step 3, a clickable rooms page shows each group of items placed in its background."/></p>
-
-- A generated (not provided) bg photo would be created alongside the items merging in, to hopefully give the items a flattering scene/Room.
-
-## Analytics and A/B testing
-
-- **Can have a test of "rooms or no rooms" first.** It shows a client whether Rooms is worth paying for.
-- **Compare items engagements b/t different Rooms or A/B testing**
-- **Rooms counts views and clicks.** 
-- Maybe some way to hook up the APIs to know which are converting to sales(s)? idk
-
->Shopify has A/B testing for [shop themes](https://changelog.shopify.com/posts/schedule-publish-and-a-b-test-new-themes-and-checkout-and-customer-account-configurations).
-
-## Competition
-
-None of these cover the whole package described here. But here are some very similar ideas. Checked December 2026.
-
-- **[ScenePose](https://apps.shopify.com/scenepose)** is the closest idea. It makes AI room photos with clickable items, for Shopify only. It launched in August 2026 and has one review, so I don't think anyone is really using it.
-- **[Etlala](https://apps.shopify.com/etlala)** makes AI scenes with clickable items, aimed at outfits and for Shopify only. It launched in October 2026 and has no reviews. Free to $19.99 a month.
-- **[Zolak](https://zolak.tech/virtual-furniture-showroom)** is a virtual furniture showroom that works on any platform, but every item needs a 3D model. [From $125 a month](https://zolak.tech/blog/best-3d-product-visualization-platforms-for-ecommerce), plus a platform fee.
-  - I briefly looked into photographing/scanning 3D models of objects but its not really worth the cost and it doesn't seem to help the AI generated photos anyway 
-- **[Stylitics](https://stylitics.com/products/visual-shopping/)** makes a retailer's existing photos shoppable, and is aimed mostly at fashion. But the website is a nightmare.
+[README.archive.md](./README.archive.md).
